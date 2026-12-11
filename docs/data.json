@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-10 21:42:53",
-  "total": 893,
-  "summary_coverage": "840/893",
-  "short_coverage": "891/893",
+  "updated": "2026-12-11 11:19:22",
+  "total": 895,
+  "summary_coverage": "842/895",
+  "short_coverage": "893/895",
   "categories": {
     "competition": {
       "label": "竞赛通知",
@@ -96,6 +96,30 @@
     "holiday"
   ],
   "notices": [
+    {
+      "title": "关于开展2027年度本科专业设置与调整工作的通知",
+      "date": "2026-12-11",
+      "link": "https://jwc.hfut.edu.cn/info2025.jsp?urltype=news.NewsContentUrl&wbtreeid=1250&wbnewsid=6221",
+      "source_tab": "新闻网",
+      "raw_date": "2026年12月11日",
+      "sub_label": "教学运行",
+      "category": "academic",
+      "pushed": false,
+      "summary": "系统提示 抱歉 可能是由下列问题导致的： 您无权访问此页面",
+      "summary_short": "系统提示抱歉可能是由下列问题导致的：您无权访问此页面"
+    },
+    {
+      "title": "关于发布2026年休宁县第一批产业创新引导资金（揭榜挂帅）项目技术需求及项目申报指南的通知",
+      "date": "2026-12-11",
+      "link": "http://kyy.hfut.edu.cn/2026/1210/c3310a325471/page.htm",
+      "source_tab": "新闻网",
+      "raw_date": "2026年12月11日",
+      "sub_label": "项目申报",
+      "category": "research",
+      "pushed": false,
+      "summary": "为进一步提升我校服务区域经济社会发展能力，学校与休宁县共同实施 “需求传导型”政产学研合作。根据《休宁县人民政府 合肥工业大学共建产业技术创新中心协议书》，依据休宁县产业发展规划，通过校地联合需求普查，共同凝练了“2026年休宁县第一批产业创新引导资金(揭榜挂帅)项目技术需求”（见附件1）。项目申报有关事项通知如下： 一、我校在职教职工牵头申报，鼓励组成学科交叉团队。承担各地产业创新引导资金项目（…",
+      "summary_short": "发布2026年休宁县第一批产业创新引导资金（揭榜挂帅）项目技"
+    },
     {
       "title": "关于开展“迎冬至”包饺子活动的通知",
       "date": "2026-12-10",
