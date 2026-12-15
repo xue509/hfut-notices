@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-14 16:41:20",
-  "total": 897,
-  "summary_coverage": "844/897",
-  "short_coverage": "895/897",
+  "updated": "2026-12-15 13:40:31",
+  "total": 901,
+  "summary_coverage": "846/901",
+  "short_coverage": "899/901",
   "categories": {
     "competition": {
       "label": "竞赛通知",
@@ -96,6 +96,52 @@
     "holiday"
   ],
   "notices": [
+    {
+      "title": "国家重点研发计划：“高端医学影像设备创新”重点专项2026年度公开项目申报指南",
+      "date": "2026-12-15",
+      "link": "http://kyy.hfut.edu.cn/2026/1215/c3310a325539/page.htm",
+      "source_tab": "新闻网",
+      "raw_date": "2026年12月15日",
+      "sub_label": "项目申报",
+      "category": "research",
+      "pushed": false,
+      "summary": "“高端医学影像设备创新”专项管理办公室发布“高端医学影像设备创新”重点专项2026年度公开项目申报指南。请各有关单位、各位老师仔细研读申报通知和指南，明确申请资格和形式审查条件要求等，积极联系相关单位联合申报。现将有关事宜通知如下： 一、项目申报要求 1. 项目申报单位根据指南相关申报要求，通过国家科技管理信息系统填写并提交项目申报书。 2. 项目牵头申报单位应与所有参与单位签署联合申报协议，并明…",
+      "summary_short": "通过国家科技管理信息系统填写并提交项目申报书"
+    },
+    {
+      "title": "关于征集JCKY“十五五”第二批项目需求的通知",
+      "date": "2026-12-15",
+      "link": "http://wzqpt.hfut.edu.cn/_s85/2026/1214/c2118a325498/page.psp",
+      "source_tab": "新闻网",
+      "raw_date": "2026年12月15日",
+      "sub_label": "",
+      "category": "notice",
+      "pushed": false,
+      "summary_short": "征集JCKY“十五五”第二批项目需求"
+    },
+    {
+      "title": "关于征集“十五五”某合作科研（MYHT领域）项目需求的通知",
+      "date": "2026-12-15",
+      "link": "http://wzqpt.hfut.edu.cn/_s85/2026/1214/c2118a325499/page.psp",
+      "source_tab": "新闻网",
+      "raw_date": "2026年12月15日",
+      "sub_label": "",
+      "category": "notice",
+      "pushed": false,
+      "summary_short": "征集“十五五”某合作科研（MYHT领域）项目需求"
+    },
+    {
+      "title": "关于屯溪路校区聚英路（三立苑——宁国路门）路段临时封闭的通知",
+      "date": "2026-12-15",
+      "link": "https://jjc.hfut.edu.cn/info/1025/1497.htm",
+      "source_tab": "新闻网",
+      "raw_date": "2026年12月15日",
+      "sub_label": "校园物业",
+      "category": "support",
+      "pushed": false,
+      "summary": "因 新能源高效智能变换与综合利用科学研究中心建设 需要 ，学校近日 对校园西侧供水管网进行迁移及树木修剪 施工。为保障师生人身安全，维护校园通行秩序，现将有关事项通知如下： 一、封闭路段 聚英路（三立苑 ——宁国路门路段，以现场硬质围挡范围为准）。 二、封闭时间 2026 年 1 2 月 17 日（周 四 ） 1 4 时 30 分至 24 时 0 0 分 。 三、绕行路线 教职工及固定车辆，请从马…",
+      "summary_short": "学校近日对校园西侧供水管网进行迁移及树木修剪施工"
+    },
     {
       "title": "关于防范低温雨雪冰冻天气的温馨提示",
       "date": "2026-12-13",
