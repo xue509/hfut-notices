@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-18 07:37:20",
-  "total": 913,
-  "summary_coverage": "858/913",
-  "short_coverage": "911/913",
+  "updated": "2026-12-18 14:35:01",
+  "total": 916,
+  "summary_coverage": "861/916",
+  "short_coverage": "914/916",
   "categories": {
     "competition": {
       "label": "竞赛通知",
@@ -96,6 +96,42 @@
     "holiday"
   ],
   "notices": [
+    {
+      "title": "2026年高级专业技术职务评审通过人员公示",
+      "date": "2026-12-18",
+      "link": "https://rsc.hfut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1025&wbnewsid=2018",
+      "source_tab": "新闻网",
+      "raw_date": "2026年12月18日",
+      "sub_label": "",
+      "category": "notice",
+      "pushed": false,
+      "summary": "系统提示 抱歉 可能是由下列问题导致的： 您无权访问此页面",
+      "summary_short": "系统提示抱歉可能是由下列问题导致的：您无权访问此页面"
+    },
+    {
+      "title": "基金委发布2027年度与英国国家科研与创新署合作研究项目指南",
+      "date": "2026-12-18",
+      "link": "http://kyy.hfut.edu.cn/2026/1218/c3310a325593/page.htm",
+      "source_tab": "新闻网",
+      "raw_date": "2026年12月18日",
+      "sub_label": "项目申报",
+      "category": "research",
+      "pushed": false,
+      "summary": "国家自然科学基金委员会发布 202 7 年度与英国国家科研与创新署（ UKRI）合作研究项目指南。请各有关单位仔细研读指南和形式审查等条件要求，积极申报。现将有关事宜通知如下： 一、项目说明 （一）资助领域。 2027年度双方在“城市环境可持续效率”（Sustainable Efficiencies in Urban Environments）主题下支持交叉研究项目。项目申请须同时包括以下两个方向…",
+      "summary_short": "基金委发布2027年度与英国国家科研与创新署合作研究项目指南"
+    },
+    {
+      "title": "关于报送学位授予点建设2026年度报告的通知",
+      "date": "2026-12-18",
+      "link": "https://xkb.hfut.edu.cn/info/1007/1644.htm",
+      "source_tab": "新闻网",
+      "raw_date": "2026年12月18日",
+      "sub_label": "教学运行",
+      "category": "academic",
+      "pushed": false,
+      "summary": "根据国务院学位委员会、教育部《关于修订印发〈学位授权点合格评估办法〉的通知》（学位〔2020〕25号）等文件要求，现组织开展学位授予点建设2026年度报告的编写与报送工作，有关工作通知如下： 1 .填报范围。 学校所有一级学科学位授予点和参加合格评估的专业学位授予点，需完成年度报告编写工作，具体名单见附件4。 2 .报告内容。 各学位授予点完成编写《学位授予点建设年度报告（2026年度）》（附件3…",
+      "summary_short": "现组织开展学位授予点建设2026年度报告的编写与报送工作"
+    },
     {
       "title": "国家重点研发计划：“地球观测与导航”重点专项2026年度项目申报指南",
       "date": "2026-12-17",
