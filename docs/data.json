@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-21 03:17:08",
-  "total": 917,
-  "summary_coverage": "862/917",
-  "short_coverage": "915/917",
+  "updated": "2026-12-21 11:27:41",
+  "total": 918,
+  "summary_coverage": "863/918",
+  "short_coverage": "916/918",
   "categories": {
     "competition": {
       "label": "竞赛通知",
@@ -107,6 +107,18 @@
       "pushed": false,
       "summary": "为切实做好教职工健康管理服务，提升大家的健康素养与自我保健能力，校工会联合校医院特邀安徽医科大学第一附属医院 、 安徽省立医院 及安徽省胸科医院的资深专家，来校开展体检报告解读及健康义诊咨询活动。欢迎广大教职工携带个人体检报告前往，现场将有专家为您详细解读指标，提供个性化的健康指导与建议。具体安排如下： 活动时间： 202 6 年 1 2 月 23 日 14:30-1 6 : 3 0 活动地点…",
       "summary_short": "来校开展体检报告解读及健康义诊咨询活动"
+    },
+    {
+      "title": "中层领导干部任前公示",
+      "date": "2026-12-21",
+      "link": "http://zzb.hfut.edu.cn/nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1061&wbnewsid=3154",
+      "source_tab": "新闻网",
+      "raw_date": "2026年12月21日",
+      "sub_label": "",
+      "category": "notice",
+      "pushed": false,
+      "summary": "系统提示 抱歉 可能是由下列问题导致的： 您没有访问当前栏目的权限,如需访问请登录webvpn，地址https://webvpn.hfut.edu.cn/login。",
+      "summary_short": "中层领导干部任前"
     },
     {
       "title": "2026年高级专业技术职务评审通过人员公示",
