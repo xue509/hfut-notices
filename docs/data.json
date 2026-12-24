@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-23 22:30:44",
-  "total": 933,
-  "summary_coverage": "877/933",
-  "short_coverage": "931/933",
+  "updated": "2026-12-24 04:17:22",
+  "total": 934,
+  "summary_coverage": "878/934",
+  "short_coverage": "932/934",
   "categories": {
     "competition": {
       "label": "竞赛通知",
@@ -96,6 +96,18 @@
     "holiday"
   ],
   "notices": [
+    {
+      "title": "关于向全体师生提供大模型算力服务的通知",
+      "date": "2026-12-24",
+      "link": "http://it.hfut.edu.cn/info/1026/3208.htm",
+      "source_tab": "新闻网",
+      "raw_date": "2026年12月24日",
+      "sub_label": "",
+      "category": "other",
+      "pushed": false,
+      "summary": "临近期末，教学、科研、学习和办公中使用大模型的需求集中增长。为回应师生需求，信息化建设与管理办公室与中国移动安徽公司对接，引入移动云算力服务，面向全体师生开放四款主流大模型的调用服务，开放期限两个月。现将有关事项通知如下： 开放模型： DeepSeek-V4.1-Flash、GLM-5.3、GLM-5.3-Flash、Qwen3.8-Flash。 一、访问方式 师生登录信息门户（ one.hfut…",
+      "summary_short": "面向全体师生开放四款主流大模型的调用服务"
+    },
     {
       "title": "关于征集相关领域对外技术合作科研项目指南需求的通知",
       "date": "2026-12-23",
