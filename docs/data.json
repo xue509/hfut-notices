@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-29 22:02:36",
-  "total": 942,
-  "summary_coverage": "886/942",
-  "short_coverage": "940/942",
+  "updated": "2026-12-30 02:33:43",
+  "total": 945,
+  "summary_coverage": "887/945",
+  "short_coverage": "943/945",
   "categories": {
     "competition": {
       "label": "竞赛通知",
@@ -96,6 +96,40 @@
     "holiday"
   ],
   "notices": [
+    {
+      "title": "关于屯溪路校区三立苑光纤迁移割接的通知",
+      "date": "2026-12-30",
+      "link": "https://jjc.hfut.edu.cn/info/1025/1502.htm",
+      "source_tab": "新闻网",
+      "raw_date": "2026年12月30日",
+      "sub_label": "",
+      "category": "other",
+      "pushed": false,
+      "summary_short": "屯溪路校区三立苑光纤迁移割接"
+    },
+    {
+      "title": "关于翡翠湖校区南门元旦期间临时封闭的通知",
+      "date": "2026-12-30",
+      "link": "https://jjc.hfut.edu.cn/info/1025/1501.htm",
+      "source_tab": "新闻网",
+      "raw_date": "2026年12月30日",
+      "sub_label": "校园物业",
+      "category": "support",
+      "pushed": false,
+      "summary_short": "翡翠湖校区南门元旦期间临时封闭"
+    },
+    {
+      "title": "关于2026年大型仪器设备开放共享评价考核结果的公示",
+      "date": "2026-12-30",
+      "link": "https://sysb.hfut.edu.cn/info/1056/2467.htm",
+      "source_tab": "新闻网",
+      "raw_date": "2026年12月30日",
+      "sub_label": "",
+      "category": "notice",
+      "pushed": false,
+      "summary": "为加强并规范大型仪器设备管理工作，促进仪器设备资源开放共享、发挥效益，根据《合肥工业大学大型仪器设备开放共享管理办法》(合工大政发〔2026〕35号)等有关规定，实验室建设与设备管理处对15家二级单位/校级公共平台的大型仪器设备开放共享情况进行了考核。经评审，现将考核结果予以公示如下： 一、二级单位考核结果 (一)优秀单位(3个) 1.分析测试中心 2.食品与生物工程学院 3.机械工程学院 (二)…",
+      "summary_short": "促进仪器设备资源开放共享、发挥效益"
+    },
     {
       "title": "关于做好2027年元旦期间实验室安全工作的通知",
       "date": "2026-12-29",
